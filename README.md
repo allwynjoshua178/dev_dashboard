@@ -1,17 +1,29 @@
-# my_app
+# Developer Growth Hub
 
-A new Flutter project.
+A Flutter app for organizing code snippets into vaults by programming language.
 
-## Getting Started
+## Features
+- Built-in vaults for Dart, Python, JavaScript, TypeScript, SQL, Rust, Go and C++
+- Create your own language vaults with a custom color and icon
+- Add, view and delete code snippets
+- Copy a snippet to the clipboard with one tap
+- Sample snippets included
+- Dark Material 3 design
 
-This project is a starting point for a Flutter application.
+## Built with
+Flutter and Dart
 
-A few resources to get you started if this is your first Flutter project:
+## Run it yourself
+```bash
+git clone https://github.com/allwynjoshua178/dev_dashboard.git
+cd dev_dashboard
+flutter pub get
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Current limitations
+Snippets and new vaults are kept in memory, so they reset when the app restarts.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Planned
+- Save snippets on the device
+- Learning Paths with developer roadmaps and guides
